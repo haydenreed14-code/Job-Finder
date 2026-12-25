@@ -1896,30 +1896,6 @@
   "review": []
  },
  {
-  "id": "ap:oasysincorporated.applicantpro.com:4286948",
-  "company": "OASYS",
-  "source": "oasys",
-  "title": "Jr/Mid Software Tester",
-  "location": "Huntsville",
-  "url": "https://oasysincorporated.applicantpro.com/jobs/4286948",
-  "first_seen": "2026-11-25",
-  "ver": 5,
-  "posted": "2026-11-25",
-  "text": "Jr/Mid Software Tester \nOASYS, INC ., a Leading-Edge Government contractor in Huntsville Alabama, is seeking a Jr/Mid Software Tester to support our customer onsite at Redstone Arsenal, Huntsville, AL. \nJob Responsibilities include: \nThe Software Tester will be responsible for ensuring the product meets requirements and increasing the quality of product releases. \nDevelops and executes comprehensive test plans, schedules, cases, and procedures to ensure products meet end-user requirements. \nPerforms software testing activities to verify proper operation and identify defects. \nDocuments, communicates, and supports analysis of test results, including resolution of open issues. \nValidates requirements with stakeholders and communicates them to software engineers for implementation. \nMinimum Requirements: \nBachelor's degree in Computer Science, Software Engineering, Information Systems, or related technical field OR equivalent hands-on testing experience. \n3+ years of experience in software testing (manual and automated). \nExperience with Agile/Scrum methodologies and understanding of the Software Development Life Cycle (SDLC). \nExperience in both manual and automated testing. \nExperience in writing and executing test cases, test scripts, and test plans. \nExperience in defect tracking and management tools (e.g., JIRA). \nKnowledge of different types of testing, including functional, regression, integration, system, usability, and UAT. \nPreferred Qualifications: \nAdvanced certification(s) in testing or quality assurance (e.g., ISTQB, CSTE, CSQA) preferred. \nRequired Education: Candidates should possess a bachelor's degree, preferably in Engineering, Cyber, Computer Information Systems, Computer Science, Math, Physics, or other STEM discipline however, years of experience may be substituted for a degree. \nEligibility: Candidates must have the ability to obtain and maintain a DoD Secret Clearance. An Active Secret Clearance is highly desired. \nAbout OASYS, INC.: Located in Huntsville, Alabama, OASYS, INC. is a technology services and products company dedicated to delivering the right solutions to our government and commercial clients. Our innovative solutions combined with today's technology and our subject matter expertise help to provide full lifecycle support for our client's needs. \nBenefits: OASYS, INC. offers a robust benefit plan to include: BC/BS of Alabama Heath & Dental, VSP Vision, Employee Stock Ownership Plan (ESOP), 401-K with Matching, Flexible Spending Account, Tuition Reimbursement, Holidays, Vacation, Short-term/Long-term Disability. \nwww.oasys-incorporated.com \nEOE AA M/F/Vet/Disability Equal Employment Opportunity is the Law: http://www1.eeoc.gov/employers/upload/eeoc_self_print_poster.pdf",
-  "years_min": 3,
-  "years_max": null,
-  "degree": "bachelor",
-  "degree_fields": [
-   "computer",
-   "engineering",
-   "math_science"
-  ],
-  "degree_equiv": true,
-  "clearance_tag": "obtain",
-  "clearance_level": "Secret",
-  "review": []
- },
- {
   "id": "ap:oasysincorporated.applicantpro.com:4284678",
   "company": "OASYS",
   "source": "oasys",
@@ -1983,30 +1959,6 @@
    "math_science"
   ],
   "degree_equiv": false,
-  "clearance_tag": "obtain",
-  "clearance_level": "Secret",
-  "review": []
- },
- {
-  "id": "ap:oasysincorporated.applicantpro.com:4287289",
-  "company": "OASYS",
-  "source": "oasys",
-  "title": "Modeling and Simulation Software Engineer",
-  "location": "Huntsville",
-  "url": "https://oasysincorporated.applicantpro.com/jobs/4287289",
-  "first_seen": "2026-11-25",
-  "ver": 5,
-  "posted": "2026-11-25",
-  "text": "Modeling and Simulation Software Engineer \nOASYS, INC., a Leading-Edge Government contractor in Huntsville Alabama, is seeking a Modeling and Simulation Software Engineer to support our Air Force customer. \nJob Responsibilities Include : \nParticipate in the development, implementation, and refinement of 3-DoF and 6-DoF physics-based simulation models \nParticipate in the modeling of vehicle trajectories, debris dispersion patterns, and dynamic system behavior \nValidate physics models against analytical results, test data, and performance requirements \nPerform end-to-end software lifecycle activities including requirements analysis, architecture, design, coding, integration, and test \nProduce technical documentation for models, algorithms, and software products \nParticipate in model reviews, design reviews, and technical interchange meetings \nSupport fielded simulation tools and assist with troubleshooting, updates, and enhancements \nMinimum Requirements: \n3-5 years with modeling and simulation software or physics based software experience \nProficiency in C++, Python, Java or other object-oriented programming languages \nPractical experience with 3-DoF and 6-DoF modeling techniques \nDemonstrated experience modeling vehicle trajectories and debris patterns \nKnowledge of physics models \nFamiliarity with Agile development practices, specifically Scrum \nExperience working on cross-discipline engineering teams \nPreferred Skills: \nExperience with Azure DevOps, Git, or other version control systems \nBackground using simulation tools/frameworks (MATLAB, Simulink, STK, physics engines) \nLinux development experience (Red Hat, Ubuntu, etc.) \nExperience with visualization tools or simulation analysis pipelines \nExperience with real-time, hardware-in-the-loop, or mission-level simulation environments \nCertified ScrumMaster (optional) \nRequired Education: \nBachelor's degree in Engineering, Computer Science, Physics, Mathematics, or another STEM discipline. Equivalent experience may be substituted for a degree. \nEligibility: \nCandidates must be able to obtain and maintain a DoD Secret Clearance; an active Secret Clearance is highly desirable. \nAbout OASYS, INC.: \nLocated in Huntsville, Alabama, OASYS, INC. delivers innovative technology solutions for government and commercial clients, providing full lifecycle support grounded in modern tools, proven expertise, and mission-focused engineering. \nBenefits: \nOASYS, INC. offers comprehensive benefits including BC/BS of Alabama Health & Dental, VSP Vision, ESOP, 401(k) with matching, Flexible Spending Account, Tuition Reimbursement, Holidays, Vacation, and Short-term/Long-term Disability. \nwww.oasys-incorporated.com \nEOE AA M/F/Vet/Disability Equal Employment Opportunity is the Law: http://www1.eeoc.gov/employers/upload/eeoc_self_print_poster.pdf",
-  "years_min": 3,
-  "years_max": 5,
-  "degree": "bachelor",
-  "degree_fields": [
-   "computer",
-   "engineering",
-   "math_science"
-  ],
-  "degree_equiv": true,
   "clearance_tag": "obtain",
   "clearance_level": "Secret",
   "review": []
@@ -2203,30 +2155,6 @@
   "review": []
  },
  {
-  "id": "ap:oasysincorporated.applicantpro.com:4287280",
-  "company": "OASYS",
-  "source": "oasys",
-  "title": "Software Developer / Engineer",
-  "location": "Huntsville",
-  "url": "https://oasysincorporated.applicantpro.com/jobs/4287280",
-  "first_seen": "2026-11-25",
-  "ver": 5,
-  "posted": "2026-11-25",
-  "text": "Software Developer / Engineer \nOASYS, INC. , a Leading-Edge Government contractor in Huntsville, Alabama, is seeking a Back-End Software Developer/Engineer with 3-5 years of experience to support the design and development of a new software product framework. This role will contribute to the foundational architecture, core services, and integration components of a next-generation system supporting our government customers in our Research Park facility. \nJob Responsibilities include: \nDesign, develop, and implement the core back-end framework and architecture for a new software product. \nBuild scalable, secure, and maintainable server-side components, APIs, and data processing services. \nIntegrate databases, cloud services, authentication mechanisms, and other backend infrastructure elements. \nDevelop modular and extensible system components to support long-term growth and expansion. \nCollaborate with front-end developers, DevSecOps engineers, and product stakeholders to align system requirements and architecture. \nEnsure adherence to secure coding practices and support compliance efforts with NIST, STIGs, FedRAMP, or similar security frameworks. \nConduct performance optimization, troubleshooting, and debugging across back-end systems and data flows. \nParticipate in code reviews, requirement-gathering sessions, and documentation of architecture and system behavior. \nSupport the integration of automated testing, monitoring, and quality assurance measures within the development process. \nMinimum Requirements: \n3-5 years of experience in back-end software development or related engineering roles. \nProficiency with one or more backend programming languages such as Python, Java, C#, or Go; Rust and Julia considered a plus. \nExperience with modern API architectures (REST, GraphQL) and database technologies (SQL/NoSQL). \nFamiliarity with cloud environments and containerization (AWS, Azure, Docker, Kubernetes). \nStrong problem-solving skills, attention to detail, and ability to work in a fast-paced team environment. \nEffective communication and interpersonal skills for collaboration with technical and non-technical stakeholders. \nAbility to obtain and maintain a DoD Secret Clearance; an active Secret Clearance is strongly preferred. \nRequired Education: Candidates should possess a bachelor's degree, preferably in Computer Science, Software Engineering, Computer Information Systems, Math, Physics, or other STEM disciplines; however, years of experience may be substituted for a degree. \nEligibility: Candidates must have the ability to obtain and maintain a DoD Secret Clearance. An Active Secret Clearance is highly desired. \nAbout OASYS, INC.: Located in Huntsville, Alabama, OASYS, INC. is a technology services and products company dedicated to delivering the right solutions to our government and commercial clients. Our innovative solutions combined with modern technology and our subject matter expertise help provide full lifecycle support for our clients' needs. \nBenefits: OASYS, INC. offers a robust benefits package including: BC/BS of Alabama Health & Dental, VSP Vision, Employee Stock Ownership Plan (ESOP), 401K with Matching, Flexible Spending Account, Tuition Reimbursement, Holidays, Vacation, Short-term/Long-term Disability. www.oasys-incorporated.com \nEOE AA M/F/Vet/Disability Equal Employment Opportunity is the Law: http://www1.eeoc.gov/employers/upload/eeoc self print_poster.pdf",
-  "years_min": 3,
-  "years_max": 5,
-  "degree": "bachelor",
-  "degree_fields": [
-   "computer",
-   "engineering",
-   "math_science"
-  ],
-  "degree_equiv": false,
-  "clearance_tag": "obtain",
-  "clearance_level": "Secret",
-  "review": []
- },
- {
   "id": "ap:oasysincorporated.applicantpro.com:4219906",
   "company": "OASYS",
   "source": "oasys",
@@ -2325,30 +2253,6 @@
   "review": []
  },
  {
-  "id": "ap:oasysincorporated.applicantpro.com:4287260",
-  "company": "OASYS",
-  "source": "oasys",
-  "title": "Software Test Analyst",
-  "location": "Huntsville",
-  "url": "https://oasysincorporated.applicantpro.com/jobs/4287260",
-  "first_seen": "2026-11-25",
-  "ver": 5,
-  "posted": "2026-11-25",
-  "text": "Software Test Analyst \nOASYS, INC ., a Leading-Edge Government contractor in Huntsville Alabama, is seeking a Software Test Analyst to support our Air Force customer onsite at Redstone Arsenal, Huntsville, AL. \nJob Responsibilities include: Contribute to the test effort for a Department of War (DoW) software development project. \nExperience with testing on software development teams for DoW software programs. \nAbility to develop test cases from software requirements \nContribute to the design and implementation of automated testing frameworks and strategies \nParticipate in system integration and end-to-end testing in distributed environments \nEnsure traceability between requirements, test cases, and results \nManage defect tracking, root cause analysis, and resolution \nSupport configuration management, baselines, and change control processes \nCollaborate with systems engineers, developers, cybersecurity, and DevSecOps teams \nExperience with test activities across the full software development lifecycle, including requirements analysis, integration, verification, and validation. \nKnowledge of systems engineering tools such as DOORS, Cameo Systems Modeler, Enterprise Architect for requirements and system modeling. \nAbility to interact with government stakeholders, contractors, and subcontractors to resolve test issues. \nUnderstanding of cybersecurity requirements including CSRMC (formerly RMF), NIST 800-53, and DoW security technical implementation guides \nKnowledge of Air Force systems, command and control architectures, or relevant operational domains considered a plus \nMinimum Requirements: \nBachelor's degree, preferably in Engineering, Systems Engineering, Cyber, Computer Information Systems, Computer Science, Math, Physics, or other STEM discipline considered a plus; however, years of experience may be substituted for a degree. \n3-5 years of experience \nActive Secret Clearance \nExcellent problem-solving skills, attention to detail, and the ability to thrive in a fast-paced environment \nStrong communication and interpersonal skills, with the ability to collaborate effectively with stakeholders at all levels \nRequired Education: Candidates should possess a bachelor's degree, preferably in Engineering, Cyber, Computer Information Systems, Computer Science, Math, Physics, or other STEM discipline however, years of experience may be substituted for a degree. \nEligibility: Candidates must have the ability to obtain and maintain a DoW Secret Clearance. An Active Secret Clearance is highly desired. \nAbout OASYS, INC.: Located in Huntsville, Alabama, OASYS, INC. is a technology services and products company dedicated to delivering the right solutions to our government and commercial clients. Our innovative solutions combined with today's technology and our subject matter expertise help to provide full lifecycle support for our client's needs. \nBenefits: OASYS, INC. offers a robust benefit plan to include: BC/BS of Alabama Heath & Dental, VSP Vision, Employee Stock Ownership Plan (ESOP), 401-K with Matching, Flexible Spending Account, Tuition Reimbursement, Holidays, Vacation, Short-term/Long-term Disability. \nwww.oasys-incorporated.com \nEOE AA M/F/Vet/Disability Equal Employment Opportunity is the Law: http://www1.eeoc.gov/employers/upload/eeoc_self_print_poster.pdf",
-  "years_min": 3,
-  "years_max": 5,
-  "degree": "bachelor",
-  "degree_fields": [
-   "computer",
-   "engineering",
-   "math_science"
-  ],
-  "degree_equiv": false,
-  "clearance_tag": "active",
-  "clearance_level": "Secret",
-  "review": []
- },
- {
   "id": "ap:oasysincorporated.applicantpro.com:4179314",
   "company": "OASYS",
   "source": "oasys",
@@ -2387,30 +2291,6 @@
   "text": "Senior Radar Engineer \nOASYS, INC ., a Leading-Edge Government contractor in Huntsville Alabama, is seeking a Senior Radar Engineer to support our customer onsite at Redstone Arsenal, Huntsville, AL. \nPrimary Responsibilities \nConduct radar system analyses, investigate customer-reported issues through detailed root\u2011cause evaluation and resolution, translate complex tactical radar algorithms into simplified real\u2011time\u2011capable representations, and prepare documentation for technical presentations to users and project leadership. \nCreate analytical tools using MATLAB or Python and mentor junior team members to support consistency, interoperability, and best practices across tool development. \nWork on-site daily at a government customer location as part of a multi\u2011contractor team, collaborating frequently with industry partners and government personnel. \nRequired Skills: \n\u2022 Strong background in radar system design, analysis, and operation \n\u2022 Experience in reverse engineering \n\u2022 Proficiency in developing software tools \n\u2022 Ability to operate Hardware\u2011in\u2011the\u2011Loop systems for radar model verification and validation \n\u2022 Solid understanding of object\u2011oriented programming, preferably in Java \n\u2022 Ability to read and interpret ADA code \n\u2022 Experience using Git for version control \n\u2022 Capability to maintain, evaluate, and improve existing codebases \n\u2022 Strong technical writing skills for proposals and instructional documentation \n\u2022 Familiarity with AGILE development methodologies \nRequired Education: Candidates should possess a bachelor's degree, preferably in Engineering, Cyber, Computer Information Systems, Computer Science, Math, Physics, or other STEM discipline, however, years of experience may be substituted for a degree. 9+ years of experience is desired for this role. \nEligibility: Candidates must have the ability to obtain and maintain a DoD Secret Clearance. An Active Secret Clearance is highly desired. \nAbout OASYS, INC.: Located in Huntsville, Alabama, OASYS, INC. is a technology services and products company dedicated to delivering the right solutions to our government and commercial clients. Our innovative solutions combined with today's technology and our subject matter expertise help to provide full lifecycle support for our client's needs. \nBenefits: OASYS, INC. offers a robust benefit plan to include: BC/BS of Alabama Heath & Dental, VSP Vision, Employee Stock Ownership Plan (ESOP), 401-K with Matching, Flexible Spending Account, Tuition Reimbursement, Holidays, Vacation, Short-term/Long-term Disability.",
   "years_min": null,
   "years_max": null,
-  "degree": "bachelor",
-  "degree_fields": [
-   "computer",
-   "engineering",
-   "math_science"
-  ],
-  "degree_equiv": false,
-  "clearance_tag": "obtain",
-  "clearance_level": "Secret",
-  "review": []
- },
- {
-  "id": "ap:oasysincorporated.applicantpro.com:4286750",
-  "company": "OASYS",
-  "source": "oasys",
-  "title": "UI/UX Engineer",
-  "location": "Huntsville",
-  "url": "https://oasysincorporated.applicantpro.com/jobs/4286750",
-  "first_seen": "2026-11-25",
-  "ver": 5,
-  "posted": "2026-11-25",
-  "text": "UI/UX Engineer \nOASYS, INC ., a Leading-Edge Government contractor in Huntsville, Alabama, is seeking a UI/UX Engineer to support our software development User Interface/User Experience development efforts for our Department of War (DoW) customers at our location in Research Park, Huntsville, Alabama. \nJob Responsibilities Include: Design, develop, and implement user-centered interfaces and experiences for DoW software applications. \nContribute and develop a responsive web and mobile interfaces using modern frameworks such as React, Vue, or Angular. \nAssist in user research, usability testing, and analyze user feedback to inform design decisions. \nCreate wireframes, prototypes, and high\u2011fidelity mockups using tools such as Figma, Miro, Sketch, or Adobe XD. \nCollaborate with developers and systems engineers to translate requirements into functional UI solutions. \nBuild and maintain design systems and component libraries to ensure consistency across products. \nWrite clean, maintainable HTML, CSS, and JavaScript with attention to accessibility, performance, and cross\u2011browser compatibility. \nContribute to feature planning. \nStay current with emerging design trends, tools, and technologies and apply them to program needs. \nMinimum Requirements: \nBachelor's degree in Engineering, Computer Science, Human\u2011Computer Interaction, Graphic Design, or other related discipline; however, years of experience may be substituted for a degree. \n1-3 years of UI/UX design and front-end development experience, or a strong portfolio demonstrating equivalent capability \nProficiency in modern design tools and front-end technologies. \nUnderstanding of user\u2011centered design principles, information architecture, and interaction design patterns. \nExperience with user research and applying user insights to product improvements. \nStrong communication and interpersonal skills with the ability to present and defend design decisions. \nRequired Education: Candidates should possess a bachelor's degree in Engineering, Computer Science, Human\u2011Computer Interaction, Graphic Design, or other design/technical discipline; however, years of experience may be substituted for a degree. \nEligibility: Candidates must have the ability to obtain and maintain a DoW Secret Clearance. Active Secret Clearance is highly desired. \nAbout OASYS, INC.: Located in Huntsville, Alabama, OASYS, INC. is a technology services and products company dedicated to delivering the right solutions to our government and commercial clients. Our innovative solutions combined with today's technology and our subject matter expertise help to provide full lifecycle support for our client's needs. \nBenefits: OASYS, INC. offers a robust benefit plan to include: BC/BS of Alabama Health & Dental, VSP Vision, Employee Stock Ownership Plan (ESOP), 401\u2011K with Matching, Flexible Spending Account, Tuition Reimbursement, Holidays, Vacation, Short\u2011term/Long\u2011term Disability. \nwww.oasys-incorporated.com EOE AA M/F/Vet/Disability Equal Employment Opportunity is the Law: http://www1.eeoc.gov/employers/upload/eeoc_self_print_poster.pdf",
-  "years_min": 1,
-  "years_max": 3,
   "degree": "bachelor",
   "degree_fields": [
    "computer",
@@ -11472,6 +11352,52 @@
    "computer",
    "engineering",
    "math_science"
+  ],
+  "degree_equiv": false,
+  "clearance_tag": "none",
+  "clearance_level": "",
+  "review": []
+ },
+ {
+  "id": "amentum:intern-software-engineer-summer-intern-huntsville-alabama-united-states",
+  "company": "Amentum",
+  "source": "amentum",
+  "title": "Intern - Software Engineer Summer Intern",
+  "location": "Huntsville, Alabama",
+  "url": "https://www.amentumcareers.com/jobs/intern-software-engineer-summer-intern-huntsville-alabama-united-states",
+  "first_seen": "2026-12-25",
+  "ver": 5,
+  "posted": "2026-12-22",
+  "text": "Job Description \nAs an Amentum Space Exploration Division (ASED) intern, you will work alongside engineers and scientists on hardware development, payload integration & operations, laboratory & test operations, modeling & simulation, space environments, scientific research and propulsion systems for programs like Human Landing Systems, Space Launch Systems and the International Space Station!\nOverview: \u00a0\nProvide software engineering intern level support for the SPoRT (Short-term Prediction Research and Transition) Center at MSFC in the Science and Technology (ST) Office for summer 2027.\nNASA SPoRT at Marshall Space Flight Center (MSFC) is a research-to-application hub that turns NASA Earth science data, models, and observations into near\u2011real\u2011time weather, air quality, and water resources products for operational use.\nSoftware Engineering support tasks to be performed include:\u00a0\nAssist the Software Engineering Team (SET) with refactoring and maintaining software\nAssist the SET with monitoring the health and status of servers.\nDocument the changes made on the servers and within the code. This includes both the configuration management of the software (GitHub) as well as internal documentation.\nDuties\u00a0\nAssist the SET with refactoring code running on servers to ensure the resources are not being overly taxed.\nMeet regularly with the SET and the NASA customer to provide progress reports.\nCollaborate with the SET to ensure that proposed refactored software design is compliant with NASA customer\u2019s requirements and development plan.\nExpectations included in the ASED Internship: \nYou are expected to have a valid driver\u2019s license, have access to an automobile, and be able to drive yourself to work locations.\nYou will be expected to attend MSFC facility scheduled tours, Technical Fellow talks, luncheons, and training sessions in addition to your work.\nWe highly encourage you to participate in activities outside of work with your fellow interns. These activities will be scheduled, with your input, by your social coordinators and will be beneficial in forming a cohesive group and lasting friendships.\nQualifications : \nCurrent enrollment in a degree program leading to a BS in Software Engineering, Computer Science, or related STEM degree is required. Enrollment in an ABET accredited institution is preferred. Must have a STAR or REAL ID. \nRequirements:\u00a0\nMaintain a minimum of a 3.0 out of 4.0 overall grade point average.\u00a0\nStrong problem-solving skills, and the pragmatic application of efficient coding.\u00a0\nAbility to work in a collaborative environment.\u00a0\nStrong written and verbal communication skills.\u00a0\nProficient with MS Office applications (Excel, PowerPoint, Word).\u00a0\nSkills\u00a0\nWrite clean, efficient, and well-documented Python code.\nFamiliarity with Linux environments (experience with Red Hat Enterprise Linux / RHEL is a plus).\nBasic experience using Git and GitHub for version control and code collaboration.\nAbility to work in a dynamic, collaborative environment by working closely with teams, supporting ad-hoc requests, and providing feedback.\nEssential Functions \nWork Environment \nOffice and laboratory environment. Requires ability to provide clear, concise, accurate and timely communication, both verbally and in writing (100%). Requires ability to interact professionally with co-workers, management, and client (100%). Requires travel in the domestic USA ( Physical Requirements \nRequires sitting for extended periods of time in meetings with peers, management, and with our client at NASA facilities to discuss technical issues (10%). Also, requires sitting for extended periods of time at a desk to write reports and perform engineering tasks (40%). Requires ability to use stairs or elevators for access between floors and multiple buildings at NASA and Amentum facilities (10%).\nEquipment and Machines \nRequires ability to operate a personal computer, a telephone, fax machine, copier, calculator, and other general office equipment (100%).\nAttendance \nNormal workday is from 7:30 a.m. through 4:30 p.m., Monday thru Friday. Minimal overtime may be required (10%) to meet schedule milestones and to support technical demands of the job. Regular attendance is a necessity and adequate arrangements for delegating duties during absences are required.\nOther Essential Functions \nThe ability to work independently with minimal supervision, to make rational decisions, and to exercise good judgment is essential (100%). Grooming and dress must be appropriate for the position and must not impose a safety risk/hazard to the employee or others.\nProof of U.S. Citizenship is required. \n#ESSCA #ASED #JSEG\n#CMSInternship\nService Contract Act (SCA) Compensation & Benefits: \nThis is an hourly, overtime-eligible position that falls under the Service Contract Act (SCA). In accordance with the Health and Welfare provisions of the SCA, and in addition to your base hourly rate, you may be eligible to receive an additional health and welfare payment for each hour you work to ensure compliance with the minimums set forth by the act. The amount you are entitled to receive will vary depending upon the fringe benefits you select now and in the future.\nCompensation Details: \n0.01 \u00a0 \u00a0 \u00a0 \u00a0\nThe compensation range or hourly rate listed for this position is provided as a good-faith estimate of what the company intends to offer for this role at the time this posting was issued. Actual compensation may vary based on factors such as job responsibilities, education, experience, skills, internal equity, market data, applicable collective bargaining agreements, and relevant laws.\nBenefits Overview: \nOur health and welfare benefits are designed to support you and your priorities. Offerings include:\nHealth, dental, and vision insurance\nPaid time off and holidays\nRetirement benefits (including 401(k) matching)\nEducational reimbursement\nParental leave\nEmployee stock purchase plan\nTax-saving options\nDisability and life insurance\nPet insurance\nNote: Benefits may vary based on employment type, location, and applicable agreements. Positions governed by a Collective Bargaining Agreement (CBA), the McNamara-O'Hara Service Contract Act (SCA), or other employment contracts may include different provisions/benefits. \nOriginal Posting: \n12/22/2026 - 01/11/2027 Amentum anticipates this job requisition will remain open for at least three days, with a closing date no earlier than three days after the original posting. This timeline may change based on business needs.\nAmentum is proud to be an Equal Opportunity Employer. Our hiring practices provide equal opportunity for employment without regard to race, sex, sexual orientation, pregnancy (including pregnancy, childbirth, breastfeeding, or medical conditions related to pregnancy, childbirth, or breastfeeding), age, ancestry, United States military or veteran status, color, religion, creed,\u00a0 marital or domestic partner status, medical condition, genetic information, national origin, citizenship status, low-income status, or mental or physical disability so long as the essential functions of the job can be performed with or without reasonable accommodation, or any other protected category under federal, state, or local law. Learn more about your rights under Federal laws and supplemental language at\u00a0 Labor Laws Posters .",
+  "years_min": null,
+  "years_max": null,
+  "degree": "bachelor",
+  "degree_fields": [
+   "computer",
+   "engineering",
+   "math_science"
+  ],
+  "degree_equiv": false,
+  "clearance_tag": "none",
+  "clearance_level": "",
+  "review": []
+ },
+ {
+  "id": "amentum:systems-engineer-sls-upper-stage-es4-huntsville-alabama-united-states-165a578b-56cb-416c-a985-64f81c5addf8",
+  "company": "Amentum",
+  "source": "amentum",
+  "title": "Systems Engineer - SLS Upper Stage (ES4)",
+  "location": "Huntsville, Alabama",
+  "url": "https://www.amentumcareers.com/jobs/systems-engineer-sls-upper-stage-es4-huntsville-alabama-united-states-165a578b-56cb-416c-a985-64f81c5addf8",
+  "first_seen": "2026-12-25",
+  "ver": 5,
+  "posted": "2026-12-22",
+  "text": "Find Your Community \nAt the heart of our thriving business are the incredible people who make it all possible. We celebrate a vibrant array of cultures, backgrounds, and experiences. Here, we foster an environment where everyone\u2014employees, clients, and partners alike\u2014are treated with the dignity and respect they deserve.\nPrioritize Your Well-Being \nOur extensive benefits package is designed with your health in mind. Enjoy wellness programs, paid holidays, generous time off, employee perks, and so much more. We\u2019re here to help you achieve a harmonious balance in your life\u2014both at work and at home.\nTogether, We Soar \nOur dynamic team consists of 10 companies united in a single mission: to venture from Moon to Mars and beyond. Join us on this extraordinary adventure!\nThis position has been aligned with Amentum Space Exploration Division.\u00a0 To learn more, click here \nPosition Description \nThe person in this position will provide systems engineering, requirements management, verification and validation (V&V) coordination, and element-level integration support to the MSFC Systems Design and Verification Branch (EV72) for the Space Launch System (SLS) Upper Stage Office (USO).\nThe successful candidate will coordinate and interface with multiple engineering disciplines, system elements, cross-program elements, and customers, as well as participate in reviews, meetings, working groups, task teams, and trade studies. The candidate will supply leadership and/or support for the development of key systems engineering products including operational concepts, system requirements, verification strategies, and interface integration activities are effectively developed, coordinated, and executed throughout the Upper Stage lifecycle.\nThis position will perform engineering and liaison functions, providing interface between the Upper Stage element, NASA organizations, contractor partners, ground systems, Orion and payload stakeholders, the engineer will ensure mission objectives and operational needs are translated into executable engineering solutions. The position supports the overarching CONOPS objective of delivering a fully integrated, verifiable, and operationally ready Upper Stage element capable of supporting safe and efficient launch vehicle processing, launch operations, and mission execution.\nPrimary Responsibilities \nProvide systems engineering and interface integration support for SLS Upper Stage design, development, and operations.\nDevelop, assess, and integrate operational requirements across all lifecycle phases including manufacturing, transportation, receiving inspection, ground processing, stacking, integrated test and checkout (ITCO), launch preparation, and mission support.\nSupport development and maintenance of Operations and Maintenance Requirements and Specifications (OMRS), Work Authorization Documents (WADs), interface requirements, verification plans, and operational procedures.\nCoordinate with NASA Centers, contractors, payload customers, and ground systems organizations to define and implement operational concepts, requirements, and integration strategies.\nSupport technical analyses, trade studies, risk assessments, and decision package development in support of the USO Chief Engineer and Lead Systems Engineer.\nCoordinate with Safety and Mission Assurance (S&MA) organizations to identify, assess, and resolve hazards and operational concerns.\nSupport and/or lead technical integration activities across multiple NASA Centers, engineering disciplines, and contractor organizations.\nDocument and control the integrated architecture through interface requirement documents, interface control documents, functional schematics, verification artifacts, technical reports, and briefing packages.\nIdentify, communicate, and manage technical and operational risks through the NASA Risk Management System.\nSupport process improvement initiatives, affordability studies, mission readiness assessments, and activities focused on improving system operability, integration effectiveness, and lifecycle cost.\nQualifications \nA degree in Engineering or related field with a minimum of 10 years of aerospace industry experience is required. Degree from an ABET-accredited university is preferred. Must be a US Citizen and have a STAR ID. \nAdditional Requirements \nExperience with systems engineering processes, including requirements development, allocation, verification planning, verification objectives, verification matrices, and verification implementation.\nExperience with Digital Engineering and Model-Based Systems Engineering (MBSE) tools such as DOORS Next Generation, Jira, MagicDraw, or similar tools.\nExperience in the development, integration, and implementation of complex aerospace or space systems.\nExperience interpreting engineering drawings, interface control documents, configuration documentation, and technical specifications.\nStrong oral, written, interpersonal, customer engagement, and presentation skills.\nProficiency with Microsoft Office applications.\nPreferred \nExperience developing plans, procedures, and operational concepts for spacecraft or launch vehicle systems.\nExperience supporting spacecraft, payload, launch vehicle, or ground operations.\nUnderstanding of launch vehicle systems definition, functional requirements development, and design integration.\nExperience with NASA and/or MSFC spacecraft, launch vehicle development, ground processing, and ground support equipment.\nFamiliarity with NASA Systems Engineering policies and processes and SLS Program operations.\nMBSE certification such as OMG-Certified Systems Modeling Professional (OCSMP).\nTravel \nOccasional travel to NASA Centers, contractor facilities, customer locations, and integration test sites may be required (approximately 0-20%, depending on mission and test requirements).\nEssential Functions \nWork Environment:\u00a0 \nOffice environment. Requires ability to provide clear, concise, accurate and timely communication, both verbally and in writing (100%). Requires ability to interact professionally with co-workers, management, and client (100%). Requires travel in the domestic USA (5%). \u00a0Requires ability to work at a computer for long periods of time (100%).\nPhysical Requirements: \nRequires sitting for extended periods of time in meetings with peers, management, and with our client at NASA facilities to discuss technical issues (10%). Also, requires sitting for extended periods of time at a desk to write reports and perform engineering tasks (80%). Requires ability to use stairs or elevators for access between floors and multiple buildings at NASA and our facilities (10%).\u00a0\u00a0\nEquipment and Machines:\u00a0 \nRequires ability to operate a personal computer, a telephone, fax machine, copier, calculator, and other general office equipment (100%).\nAttendance: \u00a0\nNormal workday 7:30-4:30, Monday thru Friday.\u00a0 Minimal overtime may be required (10%) to meet schedule milestones and to support technical demands of the job. Regular attendance is a necessity, and adequate arrangements for delegating duties during absences are required.\u00a0\nOther Essential Functions: \nThe ability to work independently with minimal supervision, and to make rational decisions, and to exercise good judgment is essential (100%). Grooming and dress must be appropriate for the position and must not impose a safety risk/hazard to the employee or others.\nProof of U.S. Citizenship is required.\u00a0 \n#ESSCA #ASED\u00a0#Amentum \nCompensation Details: \n0.01 \u00a0 \u00a0 \u00a0 \u00a0\nThe compensation range or hourly rate listed for this position is provided as a good-faith estimate of what the company intends to offer for this role at the time this posting was issued. Actual compensation may vary based on factors such as job responsibilities, education, experience, skills, internal equity, market data, applicable collective bargaining agreements, and relevant laws.\nBenefits Overview: \nOur health and welfare benefits are designed to support you and your priorities. Offerings include:\n",
+  "years_min": 10,
+  "years_max": null,
+  "degree": "none",
+  "degree_fields": [
+   "engineering"
   ],
   "degree_equiv": false,
   "clearance_tag": "none",
